@@ -1,0 +1,56 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+.one{
+    background-color: black;
+    flex-basis: 20%;
+    height: 100px;
+}
+
+.two{
+    background-color: orange;
+    flex-basis: 20%;
+    height: 100px;
+}
+
+.three{
+    background-color: blue;
+    flex-basis: 20%;
+    height: 100px;
+}
+
+.four{
+    background-color: red;
+    flex-basis: 20%;
+    height: 100px;
+}
+
+.con{
+    justify-content: space-around;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+@media screen and (max-width:800px) {
+    .one,.two,.three,.four{
+        flex-basis: 40%;
+        margin: 5px;
+    }
+}
+
+@media screen and (max-width:600px) {
+    .one,.two,.three,.four{
+        flex-basis: 100%;
+        margin: 5px;
+    }
+}
+</style>
+
+<div class="con">
+    <div class="one"></div>
+    <div class="two"></div>
+    <div class="three"></div>
+    <div class="four"></div>
+</div>

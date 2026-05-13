@@ -1,0 +1,66 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+nav{
+    background-color: black;
+    color: aliceblue;
+    padding: 20px;
+}
+
+li,h1,ul{
+    display: inline;
+}
+
+ul{
+    margin-left: 70%;
+}
+
+li{
+    color: grey;
+    cursor: pointer;
+}
+
+li:hover{
+    color: white;
+    font-size: larger;
+    transition-duration: 0.5s;
+    
+}
+
+input{
+    width: 60%;
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.box{
+    border-color: black;
+    border-width: 3px;
+    border-style: solid;
+    display: inline-block;
+    width: 220px;
+    margin: 5px;
+    
+}
+
+.box:hover{
+    color: aliceblue;
+    background-color: black;
+}
+
+
+.a{
+    margin-top: 20px;
+}
+
+.ap{
+    padding: 40px;
+}
+
+.one{
+    padding-top: 50px;
+    padding: 20px;
+}
